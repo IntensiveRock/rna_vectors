@@ -1,0 +1,26 @@
+[project]
+name = "rna-vectors"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "IntensiveRock", email = "froggycham@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.5.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+rna-vectors = "rna_vectors.compute_fourier_vectors:main"
+compute-dihedrals = "rna_vectors.extract_rna_dihedrals:main"
+compute-overlaps = "rna_vectors.compute_frame_overlaps:main"
+plot-similarity = "rna_vectors.plot_similarity_matrix:main"
+
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
