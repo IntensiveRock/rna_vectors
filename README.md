@@ -53,3 +53,23 @@ uv run plot-similarity -i <overlaps-file> -o <image-file>
 uv run plot-similarity --help # for help with this command
 
 ```
+
+## 5. Find optimal number of clusters
+
+This script uses 4 metrics to understand how appropriate the chosen number of clusters is. It scans from 2 to k. The results of this calculation is a photo with score for each of the metrics for each k and a .json file with numerical results. Look for Silhouette score and CH index peaks where Davies-Bouldin reaches a minimum.
+
+```bash
+
+uv run find-opt-clusters -i <overlaps-file> -k 10 -o optimal_clusters_evaluation.png
+
+```
+
+## 6. Cluster frames
+
+The .json file you receive from this calculation contains lists of the clusters and their members.
+
+```bash
+
+uv run cluster-frames -i <overlaps-file> -k <optimal-k> -o cluster_assignments.json
+
+```

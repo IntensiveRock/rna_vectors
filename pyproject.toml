@@ -10,7 +10,9 @@ requires-python = ">=3.12"
 dependencies = [
     "click>=8.5.1",
     "matplotlib>=3.11.2",
+    "mdtraj>=1.11.2",
     "numpy>=2.5.5",
+    "scikit-learn>=1.9.1",
     "scipy>=1.18.1",
 ]
 
@@ -19,6 +21,9 @@ rna-vectors = "rna_vectors.compute_fourier_vectors:main"
 compute-dihedrals = "rna_vectors.extract_rna_dihedrals:main"
 compute-overlaps = "rna_vectors.compute_frame_overlaps:main"
 plot-similarity = "rna_vectors.plot_similarity_matrix:main"
+find-opt-clusters = "rna_vectors.find_optimal_clusters:main"
+cluster-frames = "rna_vectors.cluster_frames:main"
+extract-medoid = "rna_vectors.extract_medoid_frames:main"
 
 
 [build-system]
