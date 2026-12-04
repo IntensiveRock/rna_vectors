@@ -73,3 +73,11 @@ The .json file you receive from this calculation contains lists of the clusters 
 uv run cluster-frames -i <overlaps-file> -k <optimal-k> -o cluster_assignments.json
 
 ```
+
+## 7. Extract frames near the middle of each cluster
+
+```bash
+
+uv run extract-near-medoid -s <overlap-file> -c <cluster-assignment-file> -n <number-from-each-cluster> -t <topolgy-file> -traj <trajectory-file>
+
+```

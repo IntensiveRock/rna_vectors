@@ -24,6 +24,7 @@ plot-similarity = "rna_vectors.plot_similarity_matrix:main"
 find-opt-clusters = "rna_vectors.find_optimal_clusters:main"
 cluster-frames = "rna_vectors.cluster_frames:main"
 extract-medoid = "rna_vectors.extract_medoid_frames:main"
+extract-near-medoid = "rna_vectors.extract_near_medoid_frames:main"
 
 
 [build-system]
